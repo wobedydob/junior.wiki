@@ -9,5 +9,5 @@ as a coding challenge for myself.
 Besides that, you are absolutely welcome to use this and expand it in your will.
 ## 🗒️ Wiki Documents
 
-* [Home](https://github.com/wobedydob/equivoluent/wiki/Home)
+* [Home](https://github.com/wobedydob/junior/wiki/Home)
 * [MORE TO COME](#)
